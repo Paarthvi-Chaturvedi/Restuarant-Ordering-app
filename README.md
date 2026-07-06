@@ -51,5 +51,8 @@ Jimmy's Diner is a great hands-on exercise for practicing several core frontend 
 It's a solid stepping stone toward building real e-commerce or ordering interfaces, since the same patterns here (cart state, running totals, checkout modals) show up in virtually every online store or food delivery app.
 
 Happy ordering! 🍕🍺
+
+
+
 <img width="605" height="862" alt="res2" src="https://github.com/user-attachments/assets/eaa87b1e-b2e0-4178-8190-75dd366c223e" />
 <img width="622" height="837" alt="res" src="https://github.com/user-attachments/assets/65907dcd-97f8-4206-80e5-f17344fd1221" />
